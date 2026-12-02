@@ -1,6 +1,6 @@
-# Jarv45 - AI-Powered Personal Finance Agent
+# FinTrack AI - AI-Powered Personal Finance Agent
 
-Jarv45 is a conversational AI finance agent that transforms natural-language requests into financial operations. Users can record income, track expenses, retrieve expense totals, and calculate their remaining balance without manually structuring transactions or performing calculations.
+FinTrack is a conversational AI finance agent that transforms natural-language requests into financial operations. Users can record income, track expenses, retrieve expense totals, and calculate their remaining balance without manually structuring transactions or performing calculations.
 
 Built with **JavaScript**, **Node.js**, **Groq-SDK**, and LLM-driven **tool calling**, Jarv45 connects conversational requests to dedicated financial functions. Its multi-turn conversation loop preserves context, processes tool results, and continues tool calls until the model generates a final response.
 
